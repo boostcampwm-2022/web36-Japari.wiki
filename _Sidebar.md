@@ -1,7 +1,7 @@
 <h1>기획</h1>
 <details>
 <summary>
-회의록
+📝 meeting notes
 </summary>
 <ul>
   <li>
