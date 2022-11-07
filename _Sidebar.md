@@ -1,7 +1,7 @@
 <h1>분류</h1>
 <details>
 <summary>
-토글
+데일리 스크럼
 </summary>
 <ul>
   <li>
