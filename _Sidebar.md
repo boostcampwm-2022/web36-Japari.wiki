@@ -4,6 +4,17 @@
       메인 페이지
     </a>
   </li>
+<h1>프로젝트 명세</h1>
+  <li>
+    <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D">
+      프로젝트 기획
+    </a>
+  </li>
+  <li>
+    <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D">
+      기술 스택
+    </a>
+  </li>
 <h1>👨🏻‍💻 팀 규칙</h1>
 <ul>
   <li>
