@@ -85,17 +85,22 @@
   - wiki 사용하여 개발 과정 기록
 ## 코드 스타일
   - JS
-    - 변수명, 함수명 camelCase
-    - 클래스, 컴포넌트명 PascalCase
+    - 변수명, 함수명
+        - `camelCase`
+    - 클래스, 컴포넌트명
+        - `PascalCase`
   - CSS
-    - kebab-case
+    - `kebab-case`
   - DB
-    - snake_case
+    - `snake_case`
   - 파일, 폴더 명
-    - 클래스, 컴포넌트인 파일은 PascalCase
-    - 그 외 파일 및 폴더는 camelCase
-  - indent, semicolon 여부, … 등
-    - tab = 2, prettier, eslint로 강제
+    - 클래스, 컴포넌트 파일
+      - `PascalCase`
+    - 그 외 파일 및 폴더 
+      - `camelCase`
+  - indent, semicolon 여부 등
+    - tab = 2
+    - prettier, eslint로 강제
   - 네이밍
     - 리뷰하면서 맞추자~
 ## 팀 회고
