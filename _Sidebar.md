@@ -1,6 +1,10 @@
 <h1>팀 규칙</h1>
 <ul>
-  <li>그라운드 룰</li>
+  <li>
+    <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/Ground-Rule">
+      그라운드 룰
+    </a>
+  </li>
   <li>컨벤션</li>
 </ul>
 <h1>회의록</h1>
