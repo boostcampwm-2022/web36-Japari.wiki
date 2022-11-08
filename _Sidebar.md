@@ -1,3 +1,9 @@
+<h1>홈</h1>
+  <li>
+    <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki">
+      홈 화면
+    </a>
+  </li>
 <h1>팀 규칙</h1>
 <ul>
   <li>
