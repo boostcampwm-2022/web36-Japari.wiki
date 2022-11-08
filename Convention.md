@@ -16,9 +16,9 @@
     "arrowParens": "avoid"
   }
   ```
-- Eslint
+- Eslint <br />
   `npx eslint --init` 으로 최초 설정 후 prettier, react, react-hooks 관련 설정 추가
-  ```js
+```js
   module.exports = {
   env: {
     browser: true,
@@ -45,8 +45,8 @@
     },
   },
 };
+```
 
-  ```
 ### CSS
 - kebab-case
 ### DB
