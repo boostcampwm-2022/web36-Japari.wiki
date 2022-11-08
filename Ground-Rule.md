@@ -30,12 +30,11 @@
     ![image](https://user-images.githubusercontent.com/102232291/200448921-fd3ae739-77ef-4e6a-be68-b22d0511ccd5.png)
         
   - 커밋 메시지
-    - 유명한 convention 쓰면 되지 않을까요?
-        - git cz 설치하여 사용 → [https://www.npmjs.com/package/git-cz](https://www.npmjs.com/package/git-cz)
-        - commit 제목 한글, 명사형
-        - 세부 내용은 issue를 미리 작성하고 연결
+    - git cz 설치하여 사용 → [https://www.npmjs.com/package/git-cz](https://www.npmjs.com/package/git-cz)
+    - commit 제목 한글, 명사형
+    - 세부 내용은 issue를 미리 작성하고 연결
   - PR 메시지
-    - 템플릿으로 관리 (참고 사항 이용해서 이슈 연결)
+    - 템플릿으로 관리 
         
     ```markdown
         ---
@@ -83,8 +82,7 @@
         ```
         
   - git project(Todo, In Progress, Done) 사용하여 이슈 관리
-  - wiki
-        - 레포부터 만들자~
+  - wiki 사용하여 개발 과정 기록
 ## 코드 스타일
   - JS
     - 변수명, 함수명 camelCase
