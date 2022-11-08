@@ -1,10 +1,25 @@
-# 코드 스타일
+# 네이밍 컨벤션
+### CSS
+- `kebab-case`
+### DB
+- `snake_case`
+### 파일, 폴더 이름
+- 클래스, 컴포넌트 파일 
+  - `PascalCase`
+- 그 외 파일, 폴더 
+  - `camelCase`
 ### JS
-- 변수명, 함수명 camelCase
-- 클래스, 컴포넌트명 PascalCase
+- 변수, 함수 
+  - `camelCase`
+- 클래스, 컴포넌트 
+  - PascalCase
 - indent, semicolon 여부, … 등
 - tab = 2, prettier, eslint로 강제
-- Prettier
+### 기타
+- 그 외 규칙은 코드 리뷰를 하면서 맞춰가기로 결정
+
+# 코드 스타일
+### Prettier
 ```js
 {
   "singleQuote": false,
@@ -15,8 +30,8 @@
   "printWidth": 120,
   "arrowParens": "avoid"
 }
-```
-- Eslint <br />
+
+### Eslint <br />
   `npx eslint --init` 으로 최초 설정 후 prettier, react, react-hooks 관련 설정 추가
 ```js
   module.exports = {
@@ -46,16 +61,6 @@
   },
 };
 ```
-
-### CSS
-- kebab-case
-### DB
-- snake_case
-### 파일, 폴더 명
-- 클래스, 컴포넌트인 파일은 PascalCase
-- 그 외 파일 및 폴더는 camelCase
-### 네이밍
-- 리뷰하면서 맞춰보기
 
 # Github 사용 규칙
 ### 브랜치 전략
