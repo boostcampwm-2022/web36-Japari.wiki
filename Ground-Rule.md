@@ -18,73 +18,73 @@
     - 서로 배려하며 소통하기
 ## Github 사용 규칙
   ### 브랜치 전략
-    - Git-flow (without release)
-    - main, develop, feature, hotfix
+  - Git-flow (without release)
+  - main, develop, feature, hotfix
         
-    ![image](https://user-images.githubusercontent.com/102232291/200448921-fd3ae739-77ef-4e6a-be68-b22d0511ccd5.png)
+  ![image](https://user-images.githubusercontent.com/102232291/200448921-fd3ae739-77ef-4e6a-be68-b22d0511ccd5.png)
      
   ### Commit
-    - 기능 개발이 끝날 때마다 commit
-    - Commit 메시지는 git cz를 사용해 작성 
+  - 기능 개발이 끝날 때마다 commit
+  - Commit 메시지는 git cz를 사용해 작성 
         - [https://www.npmjs.com/package/git-cz](https://www.npmjs.com/package/git-cz)
-    - 메시지 제목: 작업 내용을 요약해 한글로 작성
-    - 메시지 본문: 세부 내용은 따로 작성하지 않고 미리 작성한 issue를 연결
+  - 메시지 제목: 작업 내용을 요약해 한글로 작성
+  - 메시지 본문: 세부 내용은 따로 작성하지 않고 미리 작성한 issue를 연결
   ### Pull Request
-    - 작업 당일 20시까지 PR 올리기
-    - 다음날 오전 스크럼 전까지 다른 사람의 PR에 코멘트 하나씩 달기
-    - 매일 오전 스크럼 시간에 전날 PR의 <b>rebase merge</b> 여부 결정
-    - PR 메시지는 템플릿으로 관리 
+  - 작업 당일 20시까지 PR 올리기
+  - 다음날 오전 스크럼 전까지 다른 사람의 PR에 코멘트 하나씩 달기
+  - 매일 오전 스크럼 시간에 전날 PR의 <b>rebase merge</b> 여부 결정
+  - PR 메시지는 템플릿으로 관리 
         
     ```markdown
-        ---
-        name: PR template
-        about: PR template
-        title: ''
-        labels: ''
-        assignees: c99-coder, seungjae94, kimhyeongjun95, tnghd5761
+    ---
+    name: PR template
+    about: PR template
+    title: ''
+    labels: ''
+    assignees: c99-coder, seungjae94, kimhyeongjun95, tnghd5761
+      
+    ---
         
-        ---
+    ## 작업 내용
+    - 
         
-        ## 작업 내용
-        - 
+    ## 전달 사항
+    - 
         
-        ## 전달 사항
-        - 
-        
-        ## 참고 사항
-        - 
-        ```
+    ## 참고 사항
+    - 
+    ```
 
   ### Issue
-    - <b>Project</b> 탭에서 관리
-    - 작업을 시작하기 전에 issue부터 작성
-    - 작업을 끝낼 때 commit과 연결
-    - Issue 메시지는 템플릿으로 관리
+  - <b>Project</b> 탭에서 관리
+  - 작업을 시작하기 전에 issue부터 작성
+  - 작업을 끝낼 때 commit과 연결
+  - Issue 메시지는 템플릿으로 관리
         
     ```markdown
-        ---
-        name: issue template
-        about: feature template
-        title: ''
-        labels: ''
-        assignees: c99-coder, seungjae94, kimhyeongjun95, tnghd5761
+    ---
+    name: issue template
+    about: feature template
+    title: ''
+    labels: ''
+    assignees: c99-coder, seungjae94, kimhyeongjun95, tnghd5761
+      
+    ---
         
-        ---
+    ## 목적
         
-        ## 목적
+    >
         
-        >
+    ## 작업 내용
         
-        ## 작업 내용
+    - [ ]
         
-        - [ ]
-        
-        ## 참고 사항
-        
-        ```
+    ## 참고 사항
+    - 
+    ```
 
-  ### Wiki
-  - 개발 과정 기록
+### Wiki
+- 개발 과정 기록
 
 ## 팀 회고
   1. 한 주 요약 + 잘한 점 + 부족했던 점 공유
