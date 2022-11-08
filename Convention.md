@@ -16,7 +16,7 @@
     "arrowParens": "avoid"
   }
   ```
-- Eslint
+- Eslint - init을 기반으로 rules를 좀 더 설정하는 것으로 방향.
   ```js
   {
     "extends": "react-app",
