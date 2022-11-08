@@ -1,10 +1,10 @@
-<h1>홈</h1>
+<h1>📕메인</h1>
   <li>
     <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki">
-      홈 화면
+      메인 페이지
     </a>
   </li>
-<h1>팀 규칙</h1>
+<h1>👨🏻‍💻팀 규칙</h1>
 <ul>
   <li>
     <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/Ground-Rule">
@@ -13,10 +13,10 @@
   </li>
   <li>컨벤션</li>
 </ul>
-<h1>회의록</h1>
+<h1>📝회의록</h1>
 <details>
 <summary>
-📝 1주차 회의록
+1주차 회의록
 </summary>
 <ul>
   <li>
