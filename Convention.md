@@ -16,15 +16,36 @@
     "arrowParens": "avoid"
   }
   ```
-- Eslint - init을 기반으로 rules를 좀 더 설정하는 것으로 방향.
+- Eslint
+  `npx eslint --init` 으로 최초 설정 후 prettier, react, react-hooks 관련 설정 추가
   ```js
-  {
-    "extends": "react-app",
-    "rules": {
-      "indent": ["error", 2],
-      "no-unused-vars": "warn"
-    }
-  }
+  module.exports = {
+  env: {
+    browser: true,
+    es2021: true,
+  },
+  plugins: ["react", "react-hooks", "@typescript-eslint"],
+  extends: [
+    "eslint:recommended",
+    "plugin:react/recommended",
+    "plugin:react-hooks/recommended",
+    "plugin:@typescript-eslint/recommended",
+    "plugin:prettier/recommended",
+  ],
+  parser: "@typescript-eslint/parser",
+  parserOptions: {
+    ecmaVersion: "latest",
+    sourceType: "module",
+    project: "./tsconfig.json",
+  },
+  rules: {},
+  settings: {
+    react: {
+      version: "detect",
+    },
+  },
+};
+
   ```
 ### CSS
 - kebab-case
