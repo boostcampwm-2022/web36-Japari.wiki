@@ -1,7 +1,12 @@
-<h1>기획</h1>
+<h1>팀 규칙</h1>
+<ul>
+  <li>그라운드 룰</li>
+  <li>컨벤션</li>
+</ul>
+<h1>회의록</h1>
 <details>
 <summary>
-📝 meeting notes
+📝 1주차 회의록
 </summary>
 <ul>
   <li>
