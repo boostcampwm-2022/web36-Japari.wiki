@@ -25,8 +25,7 @@
      
   ### Commit
   - 기능 개발이 끝날 때마다 commit
-  - Commit 메시지는 git cz를 사용해 작성 
-        - [https://www.npmjs.com/package/git-cz](https://www.npmjs.com/package/git-cz)
+  - Commit 메시지는 <a href="https://www.npmjs.com/package/git-cz">git cz</a>를 사용해 작성 
   - 메시지 제목: 작업 내용을 요약해 한글로 작성
   - 메시지 본문: 세부 내용은 따로 작성하지 않고 미리 작성한 issue를 연결
   ### Pull Request
