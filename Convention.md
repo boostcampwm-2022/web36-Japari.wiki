@@ -4,6 +4,28 @@
 - 클래스, 컴포넌트명 PascalCase
 - indent, semicolon 여부, … 등
 - tab = 2, prettier, eslint로 강제
+- Prettier
+  ```js
+  {
+    "singleQuote": false,
+    "semi": true,
+    "useTabs": false,
+    "tabWidth": 2,
+    "trailingComma": "es5",
+    "printWidth": 120,
+    "arrowParens": "avoid"
+  }
+  ```
+- Eslint
+  ```js
+  {
+    "extends": "react-app",
+    "rules": {
+      "indent": ["error", 2],
+      "no-unused-vars": "warn"
+    }
+  }
+  ```
 ### CSS
 - kebab-case
 ### DB
