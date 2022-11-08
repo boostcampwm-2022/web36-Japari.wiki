@@ -12,9 +12,7 @@
 - 변수, 함수 
   - `camelCase`
 - 클래스, 컴포넌트 
-  - PascalCase
-- indent, semicolon 여부, … 등
-- tab = 2, prettier, eslint로 강제
+  - `PascalCase`
 ### 기타
 - 그 외 규칙은 코드 리뷰를 하면서 맞춰가기로 결정
 
