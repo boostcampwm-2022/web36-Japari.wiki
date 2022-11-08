@@ -5,17 +5,17 @@
 - indent, semicolon 여부, … 등
 - tab = 2, prettier, eslint로 강제
 - Prettier
-  ```js
-  {
-    "singleQuote": false,
-    "semi": true,
-    "useTabs": false,
-    "tabWidth": 2,
-    "trailingComma": "es5",
-    "printWidth": 120,
-    "arrowParens": "avoid"
-  }
-  ```
+```js
+{
+  "singleQuote": false,
+  "semi": true,
+  "useTabs": false,
+  "tabWidth": 2,
+  "trailingComma": "es5",
+  "printWidth": 120,
+  "arrowParens": "avoid"
+}
+```
 - Eslint <br />
   `npx eslint --init` 으로 최초 설정 후 prettier, react, react-hooks 관련 설정 추가
 ```js
