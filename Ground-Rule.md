@@ -54,9 +54,11 @@
         ## 참고 사항
         - 
         ```
-        
-  - Issue
-    - 작업을 하기 전에 issue부터 작성하고 작업을 끝낼 때 commit과 연결
+
+  ### Issue
+    - <b>Project</b> 탭에서 관리
+    - 작업을 시작하기 전에 issue부터 작성
+    - 작업을 끝낼 때 commit과 연결
     - Issue 메시지는 템플릿으로 관리
         
     ```markdown
@@ -80,9 +82,6 @@
         ## 참고 사항
         
         ```
-        
-  ### Project
-  - Todo, In Progress, Done 사용하여 이슈 관리
 
   ### Wiki
   - 개발 과정 기록
