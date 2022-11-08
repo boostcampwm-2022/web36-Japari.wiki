@@ -30,6 +30,7 @@
   "printWidth": 120,
   "arrowParens": "avoid"
 }
+```
 
 ### Eslint <br />
   `npx eslint --init` 으로 최초 설정 후 prettier, react, react-hooks 관련 설정 추가
