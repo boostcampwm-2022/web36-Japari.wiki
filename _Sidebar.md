@@ -11,7 +11,11 @@
       그라운드 룰
     </a>
   </li>
-  <li>컨벤션</li>
+  <li>
+    <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/Convention">
+      컨벤션
+    </a>
+  </li>
 </ul>
 <h1>📝 회의록</h1>
 <details>
