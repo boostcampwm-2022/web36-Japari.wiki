@@ -18,6 +18,11 @@
       기술 스택
     </a>
   </li>
+  <li>
+    <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8">
+      기능
+    </a>
+  </li>
 </ul>
 <h1>👨🏻‍💻 팀 규칙</h1>
 <ul>
