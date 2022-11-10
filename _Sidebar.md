@@ -35,7 +35,7 @@
   </li>
   <li>
     <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/UI%2FUX">
-      ERD
+      UI UX
     </a>
   </li>
 </ul>
