@@ -34,8 +34,8 @@
     </a>
   </li>
   <li>
-    <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/UI%2FUX">
-      UI UX
+    <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/UI-UX">
+      UI-UX
     </a>
   </li>
 </ul>
