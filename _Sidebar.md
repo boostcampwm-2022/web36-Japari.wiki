@@ -33,6 +33,11 @@
       ERD
     </a>
   </li>
+  <li>
+    <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/UI%2FUX">
+      ERD
+    </a>
+  </li>
 </ul>
 <h1>👨🏻‍💻 팀 규칙</h1>
 <ul>
