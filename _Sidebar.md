@@ -47,7 +47,7 @@
 <h1>📝 회의록</h1>
 <details>
 <summary>
-1주차 회의록
+ 1주차 회의록
 </summary>
 <ul>
   <li>
