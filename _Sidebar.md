@@ -6,7 +6,7 @@
     </a>
   </li>
 </ul>
-<h1>프로젝트 명세</h1>
+<h1>🛠 프로젝트 명세</h1>
 <ul>
   <li>
     <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D">
@@ -37,7 +37,7 @@
     </a>
   </li>
 </ul>
-<h1>멘토님 미팅</h1>
+<h1>👨‍🏫 멘토님 미팅</h1>
 <ul>
   <li>
     <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/22-11-01-%EB%A9%98%ED%86%A0%EB%8B%98-%EB%AF%B8%ED%8C%85">
