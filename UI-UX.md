@@ -2,6 +2,7 @@
 <kbd>
 <img src="https://user-images.githubusercontent.com/102232291/201059744-3ccf9dbb-732b-4d45-b98f-ecf9d8a2566b.svg" />
 </kbd>
+<br/><br/><br/>
 
 # 로비 페이지
 ### Default
@@ -48,6 +49,7 @@
 <kbd>
 <img src="https://user-images.githubusercontent.com/102232291/201061450-a1f1c7bf-f778-4154-80b3-6807901ff533.svg" />
 </kbd>
+<br/><br/><br/>
 
 # 대기방 페이지
 ### Default
@@ -59,6 +61,7 @@
 <kbd>
 <img src="https://user-images.githubusercontent.com/102232291/201061455-5baec2ec-5233-48c3-b4a6-cdd5d2b77fda.svg" />
 </kbd>
+<br/><br/><br/>
 
 # 게임 페이지
 <kbd>
