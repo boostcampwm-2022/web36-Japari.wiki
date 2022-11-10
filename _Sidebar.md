@@ -28,6 +28,11 @@
       API 명세서
     </a>
   </li>
+  <li>
+    <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/ERD">
+      ERD
+    </a>
+  </li>
 </ul>
 <h1>👨🏻‍💻 팀 규칙</h1>
 <ul>
