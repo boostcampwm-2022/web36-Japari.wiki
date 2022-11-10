@@ -2,8 +2,8 @@
 ![s1](https://user-images.githubusercontent.com/102232291/201059744-3ccf9dbb-732b-4d45-b98f-ecf9d8a2566b.svg)
 
 # 로비 페이지
+### Default
 ![s2](https://user-images.githubusercontent.com/102232291/201059758-a7dda9cf-c8c3-4390-b4aa-73aa5d5d3728.svg)
-
 ### 최초 닉네임 설정
 ![s3](https://user-images.githubusercontent.com/102232291/201059764-f5bdda16-745e-4ced-9ad5-4ff8bcb71ea3.svg)
 ### 방 설정
@@ -22,7 +22,9 @@
 ![s10](https://user-images.githubusercontent.com/102232291/201061450-a1f1c7bf-f778-4154-80b3-6807901ff533.svg)
 
 # 대기방 페이지
+### Default
 ![s11](https://user-images.githubusercontent.com/102232291/201061452-3fca3b52-9334-4ea7-acca-13069def0b3d.svg)
+### 방 설정 변경
 ![s12](https://user-images.githubusercontent.com/102232291/201061455-5baec2ec-5233-48c3-b4a6-cdd5d2b77fda.svg)
 
 # 게임 페이지
