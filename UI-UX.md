@@ -18,7 +18,7 @@
 ![s8](https://user-images.githubusercontent.com/102232291/201061445-443d1b9d-d91e-4f46-a972-6c184507c095.svg)
 ### 비공개 방 입장
 ![s9](https://user-images.githubusercontent.com/102232291/201061446-dfe672aa-5a70-432e-9a37-98cfdfdf472a.svg)
-### 닉네임 클릭시 드롭다운
+### 유저 닉네임 클릭
 ![s10](https://user-images.githubusercontent.com/102232291/201061450-a1f1c7bf-f778-4154-80b3-6807901ff533.svg)
 
 # 대기방 페이지
