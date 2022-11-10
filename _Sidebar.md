@@ -37,6 +37,13 @@
     </a>
   </li>
 </ul>
+<h1>멘토님 미팅</h1>
+<ul>
+  <li>
+    <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/22-11-09-%EB%A9%98%ED%86%A0%EB%8B%98-%EB%AF%B8%ED%8C%85">
+      22.11.09 멘토님 미팅
+  </li>
+</ul>
 <h1>📝 회의록</h1>
 <details>
 <summary>
