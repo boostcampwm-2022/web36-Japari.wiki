@@ -65,7 +65,7 @@
     </a>
   </li>
 </ul>
-<h1>📝 회의록</h1>
+<h1>📝 스크럼</h1>
 <details>
 <summary>
  1주차 회의록
@@ -98,4 +98,11 @@
   </li>
 </ul>
 </details>
-<h1></h1>
+<h1>회고록</h1>
+<ul>
+  <li>
+    <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/1%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0%EB%A1%9D">
+      1주차 회고록
+    </a>
+  </li>
+</ul>
