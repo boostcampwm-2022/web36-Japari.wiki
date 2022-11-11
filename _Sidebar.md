@@ -98,7 +98,7 @@
   </li>
 </ul>
 </details>
-<h1>회고록</h1>
+<h1>🔙 회고록</h1>
 <ul>
   <li>
     <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%EB%A1%9D">
@@ -106,3 +106,5 @@
     </a>
   </li>
 </ul>
+
+<h1>💻 기술 블로그<h1/>
