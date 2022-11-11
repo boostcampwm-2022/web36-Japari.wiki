@@ -6,6 +6,19 @@
     </a>
   </li>
 </ul>
+<h1>👨🏻‍💻 팀 규칙</h1>
+<ul>
+  <li>
+    <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/Ground-Rule">
+      그라운드 룰
+    </a>
+  </li>
+  <li>
+    <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/Convention">
+      컨벤션
+    </a>
+  </li>
+</ul>
 <h1>🛠 프로젝트 명세</h1>
 <ul>
   <li>
@@ -36,19 +49,6 @@
   <li>
     <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/UI-UX">
       UI-UX
-    </a>
-  </li>
-</ul>
-<h1>👨🏻‍💻 팀 규칙</h1>
-<ul>
-  <li>
-    <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/Ground-Rule">
-      그라운드 룰
-    </a>
-  </li>
-  <li>
-    <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/Convention">
-      컨벤션
     </a>
   </li>
 </ul>
