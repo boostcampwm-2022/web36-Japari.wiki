@@ -47,6 +47,11 @@
     </a>
   </li>
   <li>
+    <a href="https://docs.google.com/spreadsheets/d/1tG7-bIU4sdQgXN3r3eeUG9SnWpdQ8-iF9afoqeT7vjs/edit#gid=1014222519">
+      Backlog
+    </a>
+  </li>
+  <li>
     <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/UI-UX">
       UI-UX
     </a>
