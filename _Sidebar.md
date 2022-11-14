@@ -92,7 +92,7 @@
     </a>
   </li>
   <li>
-    <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/22.11.11-%ED%9A%8C%EC%9D%98%EB%A1%9D">
+    <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/22-11-11-%ED%9A%8C%EC%9D%98%EB%A1%9D">
       22.11.11 회의록
     </a>
   </li>
