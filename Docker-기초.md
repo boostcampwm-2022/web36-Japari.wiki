@@ -16,7 +16,9 @@ Linux는 한 대의 컴퓨터 안에서 각각의 앱이 격리된 환경(contai
 
 예를 들어, A container에서 git과 Node.js를 설치하더라도 B container에는 아무런 변화도 일어나지 않는다. 
 
-Docker는 격리된 실행 환경(container)을 image로 저장, 업로드, 다운로드 할 수 있도록 해주는 툴이다. Docker를 사용하면 손쉽게 개발 환경과 배포 환경을 일치시킬 수 있다.
+이 때, Docker는 격리된 실행 환경(container)을 image로 저장, 업로드, 다운로드 할 수 있게 해준다. 
+
+Docker를 사용하면 손쉽게 개발 환경과 배포 환경을 일치시킬 수 있다.
 
 ## Docker 설치
 
