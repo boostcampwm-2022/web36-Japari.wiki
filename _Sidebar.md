@@ -111,8 +111,7 @@
     </a>
   </li>
 </ul>
-
 <h1>💻 기술 블로그</h1>
+<h3>🐳 Docker</h3>
 
-  &nbsp;🐳 <b>Docker</b>
   - <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/Docker-%EA%B8%B0%EC%B4%88">Docker 기초</a>
