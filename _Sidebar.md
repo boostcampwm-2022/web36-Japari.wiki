@@ -112,7 +112,7 @@
   </li>
 </ul>
 
-<h1>💻 기술 블로그<h1/>
+<h1>💻 기술 블로그</h1>
 <details>
 <summary>
   DevOps
@@ -124,4 +124,4 @@
     </a>
   </li>
 </ul>
-<details/>
+</details>
