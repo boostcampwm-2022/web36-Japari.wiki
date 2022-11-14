@@ -10,13 +10,17 @@
 - <a href="https://www.youtube.com/watch?v=_38dU6GExDo&list=PL59XYlbq_u_3kXjz7-ML4vxwQxH6MdXTG&index=5&ab_channel=%EC%83%9D%ED%99%9C%EC%BD%94%EB%94%A9">docker push</a>
 - <a href="https://www.youtube.com/watch?v=EK6iYRCIjYs&list=PL59XYlbq_u_3kXjz7-ML4vxwQxH6MdXTG&index=6&ab_channel=%EC%83%9D%ED%99%9C%EC%BD%94%EB%94%A9">docker compose</a>
 
-## Motivation
+## Docker란?
 
-배포 환경을 구성하는 과정은 굉장히 번거롭다.
+Linux는 한 대의 컴퓨터 안에서 각각의 앱이 격리된 환경(container)에서 실행될 수 있도록 하는 기능을 제공한다. 
 
-Linux에서는 한 대의 컴퓨터 안에서 각각의 앱이 격리된 환경(container)에서 실행될 수 있도록 해주는 기능을 제공한다. container에는 OS 전체가 아닌 앱을 실행하는데 필요한 라이브러리와 실행 파일만 설치되어 있다.
+예를 들자면 A container에서 python을 설치하더라도 B container에는 python이 설치되지 않는 방식으로 작동한다.
 
-Docker는 container를 이용해 의존성 충돌 문제를 해결해준다. 또, 개발 환경과 배포 환경이 일치 되도록 해준다. 
+이 때, container에는 OS 전체가 아닌 앱을 실행하는데 필요한 라이브러리와 실행 파일만 설치되어 있다.
+
+Docker는 격리된 실행 환경(container)을 image로 저장, 업로드, 다운로드 할 수 있도록 해주는 툴이다.
+
+Docker를 사용하면 손쉽게 개발 환경과 배포 환경을 일치시킬 수 있게 된다.
 
 ## Docker 설치
 
