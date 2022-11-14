@@ -12,7 +12,7 @@
 
 ## Docker란?
 
-Linux는 한 대의 컴퓨터 안에서 각각의 앱이 격리된 환경(container)에서 실행될 수 있도록 하는 기능을 제공한다. 
+Linux는 한 대의 컴퓨터 안에서 여러 프로그램을 각자 격리된 환경(container)에서 실행할 수 있도록 해주는 기능을 제공한다. 
 
 예를 들어, A container에서 git과 Node.js를 설치하더라도 B container에는 아무런 변화도 일어나지 않는다. 
 
