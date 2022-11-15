@@ -3,6 +3,96 @@ https://www.notion.so/API-369d507bcd0c46298f18298975ea30fa
 
 # Web API
 
+<table class="table table-bordered table-hover table-condensed">
+<thead><tr><th title="Field #1">이름</th>
+<th title="Field #2">API_URL</th>
+<th title="Field #3">Method</th>
+<th title="Field #4">Request</th>
+<th title="Field #5">Response</th>
+<th title="Field #6">Status</th>
+</tr></thead>
+<tbody><tr>
+<td>로그인 및 회원가입</td>
+<td>/auth/login</td>
+<td>GET</td>
+<td> </td>
+<td>
+
+```json
+{
+    “message”: 로그인 성공
+}
+```
+
+</td>
+<td align="right">200</td>
+</tr>
+<tr>
+<td>로그아웃</td>
+<td>/auth/logout</td>
+<td>POST</td>
+<td>{<br/>  user_id: &quot;f9824gqf0ag82gh2098fh&quot;,<br/>}</td>
+<td>{<br/>  &quot;message&quot;: &quot;로그아웃 성공&quot;<br/>}</td>
+<td align="right">201</td>
+</tr>
+<tr>
+<td>친구 등록</td>
+<td>/friend</td>
+<td>POST</td>
+<td>{<br/>  “my_email”: “my@gmail.com”<br/>  “friend_email”: “friend@gmail.com”<br/>}</td>
+<td>{<br/>  “message”: “친구 등록 성공”<br/>}</td>
+<td align="right">201</td>
+</tr>
+<tr>
+<td>친구 삭제</td>
+<td>/friend</td>
+<td>DELETE</td>
+<td>{<br/>  “my_email”: “my@gmail.com”<br/>  “friend_email”: “friend@gmail.com”<br/>}</td>
+<td>{<br/>  “message”: “친구 삭제 성공”<br/>}</td>
+<td align="right">204</td>
+</tr>
+<tr>
+<td>유저 정보 조회</td>
+<td>/user/:id</td>
+<td>GET</td>
+<td> </td>
+<td>{<br/>  &quot;user_id&quot;: 1,<br/>  &quot;email&quot;: &quot;mailto:japari@gmail.com&quot;,<br/>  &quot;nickname&quot;: &quot;japari&quot;,<br/>  &quot;score&quot;: 2000,<br/>  &quot;profile_image&quot;: &quot;public/profile/default.jpg&quot;<br/>}</td>
+<td align="right">200</td>
+</tr>
+<tr>
+<td>유저 정보 변경</td>
+<td>/user/:id</td>
+<td>PUT</td>
+<td>{<br/>  &quot;user_id&quot;: 1,<br/>  &quot;email&quot;: &quot;mailto:japari@gmail.com&quot;,<br/>  &quot;nickname&quot;: &quot;japari&quot;,<br/>  &quot;score&quot;: 2000,<br/>  &quot;profile_image&quot;: &quot;public/profile/default.jpg&quot;<br/>}</td>
+<td>{<br/>  “message”: “유저 정보 변경 성공”<br/>}</td>
+<td align="right">201</td>
+</tr>
+<tr>
+<td>유저 정보 삭제</td>
+<td>/user/:id</td>
+<td>DELETE</td>
+<td>{ &quot;user_id&quot;: 1 }</td>
+<td>{<br/>  “message”: “유저 삭제 성공”<br/>}</td>
+<td align="right">204</td>
+</tr>
+<tr>
+<td>유저 목록 조회(친구, 랭킹)</td>
+<td>/user/list</td>
+<td>GET</td>
+<td> </td>
+<td>{<br/>  &quot;friend&quot;: [<br/>    {<br/>      &quot;user_id&quot;: 1,<br/>      &quot;email&quot;: &quot;japari@gmail.com&quot;,<br/>      &quot;nickname&quot;: &quot;japari&quot;,<br/>      &quot;score&quot;: 2000,<br/>      &quot;profile_image&quot;: &quot;public/profile/1.jpg&quot;<br/>    }, <br/>    ...<br/>  ],<br/>  &quot;ranking&quot;: [<br/>    {<br/>      &quot;user_id&quot;: 32,<br/>      &quot;email&quot;: &quot;bestman@naver.com&quot;,<br/>      &quot;nickname&quot;: &quot;monster&quot;,<br/>      &quot;score&quot;: 32000,<br/>      &quot;profile_image&quot;: &quot;public/profile/2.jpg&quot;<br/>    }, <br/>    ...<br/>  ]<br/>}</td>
+<td align="right">200</td>
+</tr>
+<tr>
+<td>게임 정보 목록 조회</td>
+<td>/game</td>
+<td>GET</td>
+<td> </td>
+<td>[<br/>  {<br/>    &quot;game_id&quot;: 1,<br/>    &quot;name&quot;: &quot;CatchMind&quot;,<br/>    &quot;minimum_people&quot;: 2<br/>  }, …<br/>]</td>
+<td align="right">200</td>
+</tr>
+</tbody></table>
+
 | 이름               | API\_URL     | Method | Request                                                                                                                                                                | Response                                                                                                                                                                                                                                                                                                                                                                                                                                                                   | Status |
 | ---------------- | ------------ | ------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ |
 | 로그인 및 회원가입       | /auth/login  | GET    |                                                                                                                                                                        | {<br>  “message”: "로그인 성공"<br>}                                                                                                                                                                                                                                                                                                                                                                                                                                            | 200    |
