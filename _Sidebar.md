@@ -103,6 +103,23 @@
   </li>
 </ul>
 </details>
+<details>
+<summary>
+2주차 회의록
+</summary>
+<ul>
+  <li>
+    <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/22-11-14-%ED%9A%8C%EC%9D%98%EB%A1%9D">
+      22.11.14 회의록
+    </a>
+  </li>  
+  <li>
+    <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/22-11-15-%ED%9A%8C%EC%9D%98%EB%A1%9D">
+      22.11.15 회의록
+    </a>
+  </li>
+</ul>
+</details>
 <h1>🔙 회고록</h1>
 <ul>
   <li>
