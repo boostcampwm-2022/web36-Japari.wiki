@@ -3,7 +3,16 @@ https://www.notion.so/API-369d507bcd0c46298f18298975ea30fa
 
 # Web API
 
-<table><thead><tr><td>이름 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </td><td>API_URL</td><td>Method</td><td>Request</td><td>Response</td><td>Status</td></tr></thead><tbody><tr><td>로그인 및 회원가입</td><td>/auth/login</td><td>GET</td><td></td><td><pre lang="json"><code>{
+<table>
+<colgroup>
+  <col width="30%">
+  <col width="10%">
+  <col width="10%">
+  <col width="10%">
+  <col width="10%">
+  <col width="30%">
+</colgroup>
+<thead><tr><td>이름</td><td>API_URL</td><td>Method</td><td>Request</td><td>Response</td><td>Status</td></tr></thead><tbody><tr><td>로그인 및 회원가입</td><td>/auth/login</td><td>GET</td><td></td><td><pre lang="json"><code>{
   "message": "로그인 성공"
 }</code></pre></td><td>200</td></tr><tr><td>로그아웃</td><td>/auth/logout</td><td>POST</td><td><pre lang="json"><code>{
   "user_id": 1,
