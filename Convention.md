@@ -1,4 +1,4 @@
-## 네이밍 컨벤션
+# 네이밍 컨벤션
 ### CSS
 - `kebab-case`
 ### DB
@@ -16,7 +16,7 @@
 ### 기타
 - 그 외 규칙은 코드 리뷰를 하면서 맞춰가기로 결정
 
-## 코드 스타일
+# 코드 스타일
 ### Prettier
 ```js
 {
@@ -60,3 +60,38 @@
   },
 };
 ```
+# 폴더 구조 컨벤션
+- 프로젝트를 진행하면서 바뀔 수 있으므로 확정하지 않는다.
+## 프론트엔드
+
+- public
+- src
+    - api
+    - pages
+        - LandingPage
+            - index.tsx
+            - style.ts
+    - components
+    - hooks
+    - constants
+    - utils
+    - store
+    - styles (reset, global, theme)
+    - @types
+        - index.d.ts
+        - `import { BuildingUploading } from "@types";`
+        - ![image](https://user-images.githubusercontent.com/86656921/201844025-5003ba77-0371-43aa-8c9a-ad150ea1ccdf.png)
+        - `building.d.ts`
+        - ![image](https://user-images.githubusercontent.com/86656921/201843923-ceb83af8-4d21-44ea-a3cc-efe98f33237c.png)
+
+        
+        
+    
+
+---
+
+## 백엔드
+
+- `nest new .`
+- prisma, MySQL 적용
+    - [https://github.com/seungjae94/nestjs-prisma-mysql-example/blob/master/docs/DOC1.md](https://github.com/seungjae94/nestjs-prisma-mysql-example/blob/master/docs/DOC1.md)
