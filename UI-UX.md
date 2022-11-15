@@ -3,7 +3,8 @@
 
 <details>
 <summary>
-</summary
+와이어 프레임
+</summary>
 
 # 랜딩 페이지
 <kbd>
@@ -74,3 +75,5 @@
 <kbd>
 <img src="https://user-images.githubusercontent.com/102232291/201061457-1759f1a2-d0fd-4362-9129-b5c4e16194e8.svg" />
 </kbd>
+
+</details>
