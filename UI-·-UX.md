@@ -123,7 +123,6 @@
 </kbd>
 
 # 대기방 페이지
-### Default
 <kbd>
 <image src="https://user-images.githubusercontent.com/102232291/201897855-75b1ab72-e638-493e-a48c-6470b8bd43f0.svg" />
 </kbd>
