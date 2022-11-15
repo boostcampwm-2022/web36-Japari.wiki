@@ -68,7 +68,7 @@ https://www.notion.so/API-369d507bcd0c46298f18298975ea30fa
 
 # Socket Event
 
-<table><thead><tr><td>이름</td><td>이벤트 이름</td><td>데이터</td><td>송수신자</td><td>대상</td></tr></thead><tbody><tr><td>로비페이지 채팅 보내기</td><td>chat_lobby</td><td><pre lang="json"><code>{
+<table><thead><tr><td><pre>이름                  </pre></td><td>이벤트 이름</td><td>데이터</td><td>송수신자</td><td>대상</td></tr></thead><tbody><tr><td>로비페이지 채팅 보내기</td><td>chat_lobby</td><td><pre lang="json"><code>{
   "sender": "nickname",
   "message": "안녕",
   "send_time": "2022-11-14 16:40"
