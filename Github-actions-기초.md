@@ -108,7 +108,7 @@ github는 `github`, `env`, `job`, `steps`, `runner`, `secrets` 등 다양한 con
 
 context를 사용하면 runner에게 다양한 정보를 전달할 수 있다.
 
-### **secrets**
+## **Secrets**
 
 `Settings > Secrets > Actions` 에 들어가서 New repository secret 버튼을 눌러보자. 
 
