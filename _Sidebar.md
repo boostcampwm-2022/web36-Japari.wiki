@@ -155,3 +155,7 @@
 <h3>🐳 Docker</h3>
 
   - <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/Docker-%EA%B8%B0%EC%B4%88">Docker 기초</a>
+
+<h3> Github actions</h3>
+
+  - <a href="">Github actions 기초</a>
