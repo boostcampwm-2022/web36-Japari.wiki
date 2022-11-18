@@ -69,6 +69,11 @@
       22.11.09 멘토님 미팅
     </a>
   </li>
+  <li>
+    <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/22-11-17-%EB%A9%98%ED%86%A0%EB%8B%98-%EB%AF%B8%ED%8C%85">
+      22.11.17 멘토님 미팅
+    </a>
+  </li>
 </ul>
 <h1>📝 회의록</h1>
 <details>
@@ -151,6 +156,24 @@
     </a>
   </li>
 </ul>
+<h1> 피어세션</h1>
+<details>
+<summary>
+2주차 피어세션
+</summary>
+<ul>
+  <li>
+    <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/2%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-%EC%A4%80%EB%B9%84">
+      2주차 피어세션 준비
+    </a>
+  </li>  
+  <li>
+    <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/2%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-%ED%9A%8C%EA%B3%A0">
+      2주차 피어세션 회고
+    </a>
+  </li>
+</ul>
+</details>
 <h1>💻 기술 블로그</h1>
 <h3>🚀 배포</h3>
 
