@@ -8,11 +8,12 @@
   - `PascalCase`
 - 그 외 파일, 폴더 
   - `camelCase`
+- client/pages 하위 파일은 컴포넌트지만 예외로 `camelCase` 사용
 ### JS
-- 변수, 함수 
-  - `camelCase`
 - 클래스, 컴포넌트 
   - `PascalCase`
+- 변수, 함수 
+  - `camelCase`
 ### 기타
 - 그 외 규칙은 코드 리뷰를 하면서 맞춰가기로 결정
 
