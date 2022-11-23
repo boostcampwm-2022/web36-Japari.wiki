@@ -36,10 +36,9 @@
 - 로비 페이지
     - `/lobby`
 - 대기실 페이지
-    - `/room/:id`
-        - game 정보 불러온 후, state에 따라서 페이지 조건부 렌더링
+    - `/waiting/:id`
 - 게임 페이지
-    - `/room/:id`
+    - `/playing/:id`
         - game 정보 불러온 후, participants에 user가 속해있는지 검사 후, 없으면 로비로 리다이렉트
 
 # 코드 스타일
