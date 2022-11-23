@@ -56,6 +56,11 @@
       UI · UX
     </a>
   </li>
+  <li>
+    <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EB%B0%8F-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-%EB%A1%9C%EC%A7%81">
+      로그인 및 회원가입 로직
+    </a>
+  </li>
 </ul>
 <h1>👨‍🏫 멘토님 미팅</h1>
 <ul>
