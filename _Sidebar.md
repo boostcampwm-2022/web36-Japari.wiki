@@ -188,27 +188,27 @@
 </summary>
 <ul>
   <li>
-    <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/22-11-21-%ED%9A%8C%EC%9D%98%EB%A1%9D">
+    <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/22-11-28-%ED%9A%8C%EC%9D%98%EB%A1%9D">
       22.11.28 회의록
     </a>
   </li>  
   <li>
-    <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/22-11-22-%ED%9A%8C%EC%9D%98%EB%A1%9D">
+    <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/22-11-29-%ED%9A%8C%EC%9D%98%EB%A1%9D">
       22.11.29 회의록
     </a>
   </li>
   <li>
-    <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/22-11-23-%ED%9A%8C%EC%9D%98%EB%A1%9D">
+    <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/22-11-30-%ED%9A%8C%EC%9D%98%EB%A1%9D">
       22.11.30 회의록
     </a>
   </li>  
   <li>
-    <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/22-11-24-%ED%9A%8C%EC%9D%98%EB%A1%9D">
+    <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/22-12-01-%ED%9A%8C%EC%9D%98%EB%A1%9D">
       22.12.01 회의록
     </a>
   </li>
   <li>
-    <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/22-11-25-%ED%9A%8C%EC%9D%98%EB%A1%9D">
+    <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/22-12-02-%ED%9A%8C%EC%9D%98%EB%A1%9D">
       22.12.02 회의록
     </a>
   </li>
