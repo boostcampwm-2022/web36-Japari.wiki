@@ -5,6 +5,11 @@
       메인 페이지
     </a>
   </li>
+  <li>
+    <a href="https://www.notion.so/Web36-Japari-748d29de31b24149be90a5d1c179df21">
+      Notion
+    </a>
+  </li>
 </ul>
 <h1>👨🏻‍💻 팀 규칙</h1>
 <ul>
@@ -54,11 +59,6 @@
   <li>
     <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/UI-%C2%B7-UX">
       UI · UX
-    </a>
-  </li>
-  <li>
-    <a href="https://www.notion.so/Web36-Japari-748d29de31b24149be90a5d1c179df21">
-      Notion
     </a>
   </li>
   <li>
