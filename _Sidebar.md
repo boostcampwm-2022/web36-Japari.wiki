@@ -288,6 +288,11 @@
       3주차 피어세션 회고
     </a>
   </li>
+  <li>
+    <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/4%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-%ED%9A%8C%EA%B3%A0">
+      4주차 피어세션 회고
+    </a>
+  </li>
 </ul>
 </details>
 <details>
