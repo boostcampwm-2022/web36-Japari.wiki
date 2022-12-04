@@ -37,6 +37,11 @@
     </a>
   </li>
   <li>
+    <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/%EA%B8%B0%EC%88%A0-%EC%84%A0%EC%A0%95-%EC%9D%B4%EC%9C%A0">
+      기술 선정 이유
+    </a>
+  </li>
+  <li>
     <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8">
       기능
     </a>
