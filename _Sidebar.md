@@ -224,6 +224,38 @@
   </li>
 </ul>
 </details>
+<details>
+<summary>
+5주차 회의록
+</summary>
+<ul>
+  <li>
+    <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/22-12-05-%ED%9A%8C%EC%9D%98%EB%A1%9D">
+      22.12.05 회의록
+    </a>
+  </li>  
+  <li>
+    <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/22-12-06-%ED%9A%8C%EC%9D%98%EB%A1%9D">
+      22.12.06 회의록
+    </a>
+  </li>
+  <li>
+    <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/22-12-07-%ED%9A%8C%EC%9D%98%EB%A1%9D">
+      22.12.07 회의록
+    </a>
+  </li>  
+  <li>
+    <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/22-12-08-%ED%9A%8C%EC%9D%98%EB%A1%9D">
+      22.12.08 회의록
+    </a>
+  </li>
+  <li>
+    <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/22-12-09-%ED%9A%8C%EC%9D%98%EB%A1%9D">
+      22.12.09 회의록
+    </a>
+  </li>
+</ul>
+</details>
 <h1>📅 스프린트 계획</h1>
 <ul>
   <li>
