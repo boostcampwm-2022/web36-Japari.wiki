@@ -320,6 +320,11 @@
       5주차 스프린트 계획
     </a>
   </li>
+  <li>
+    <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/6%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D">
+      6주차 스프린트 계획
+    </a>
+  </li>
 </ul>
 <h1>🔙 회고록</h1>
 <ul>
