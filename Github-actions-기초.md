@@ -1,5 +1,3 @@
-<b>이승재 · 2022-11-17</b>
-
 ## Github actions란?
 
 Github actions는 push, issue 등록, PR merge 등 특정 이벤트가 발생했을 때 runner를 이용해 규정한 동작을 해주는 기능이다.
