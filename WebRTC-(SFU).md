@@ -3,7 +3,7 @@
 - 저희 조는 SFU 미디어 서버로 **mediasoup**를 사용하여 화상대화를 구현하였습니다. 저희의 플랫폼의 경우, 한 방에 최대 8명이 방에 들어가게 되는데, 소규모 N:M 형식의 실시간 스트리밍에 적합한 **SFU 방식**을 채택했습니다.
     - SFU 방식은 연결된 모든 사용자에게 데이터를 보낼 필요없이 서버에게만 데이터를 보내주기 때문에 P2P 방식보다 **클라이언트의 부하가 현저히 줄어들게 됩니다.**
 
-<img src="https://user-images.githubusercontent.com/67825309/209076849-be46e8f1-3cfa-4a50-9e44-6b073d305bf6.png" width="800px" />
+<img src="https://user-images.githubusercontent.com/67825309/209076849-be46e8f1-3cfa-4a50-9e44-6b073d305bf6.png" width="600px" />
 
 - 로직
     1. 유저가 로컬 stream을 설정
