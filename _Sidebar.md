@@ -455,6 +455,11 @@
       시각화를 이용한 버그 해결
     </a>
   </li>
+  <li>
+    <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/자동배포 및 로컬 환경 차이로 발생한 문제">
+      자동배포 및 로컬 환경 차이로 발생한 문제
+    </a>
+  </li>
 <li>
 <h3>🚀 배포</h3>
 
