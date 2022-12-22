@@ -446,7 +446,7 @@
     </a>
   </li>
   <li>
-    <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/WebRTC---SFU">
+    <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/WebRTC-(SFU)">
       WebRTC - SFU
     </a>
   </li>
