@@ -440,6 +440,11 @@
       Responsive Web
     </a>
   </li>
+  <li>
+    <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/bug-fix-using-visualization">
+      시각화를 이용한 버그 해결
+    </a>
+  </li>
 <li>
 <h3>🚀 배포</h3>
 
