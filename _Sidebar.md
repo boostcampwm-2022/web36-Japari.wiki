@@ -451,6 +451,11 @@
     </a>
   </li>
   <li>
+    <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/캔버스 이미지 전송 최적화">
+      캔버스 이미지 전송 최적화
+    </a>
+  </li>
+  <li>
     <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/시각화를 이용한 버그 해결">
       시각화를 이용한 버그 해결
     </a>
