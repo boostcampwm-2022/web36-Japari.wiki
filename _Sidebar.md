@@ -434,6 +434,13 @@
 </ul>
 </details>
 <h1>💻 기술적 경험</h1>
+<ul>
+  <li>
+    <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/Responsive-Web">
+      Responsive Web
+    </a>
+  </li>
+<li>
 <h3>🚀 배포</h3>
 
   - <a href="https://github.com/boostcampwm-2022/web36-Japari/wiki/Docker-%EA%B8%B0%EC%B4%88">Docker 기초</a>
