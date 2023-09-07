@@ -7,4 +7,4 @@
 |J003|J065|J146|J203|
 |:---:|:---:|:---:|:---:|
 |<img src="https://github.com/tnghd5761.png" width="300"/>|<img src="https://github.com/kimhyeongjun95.png" width="300"/>|<img src="https://github.com/seungjae94.png" width="300"/>|<img src="https://github.com/c99-coder.png" width="300"/>|
-|[강수홍](https://github.com/tnghd5761)|[김형준](https://github.com/kimhyeongjun95)|[이승재](https://github.com/seungjae94)|[최성호](https://github.com/c99-dev|
+|[강수홍](https://github.com/tnghd5761)|[김형준](https://github.com/kimhyeongjun95)|[이승재](https://github.com/seungjae94)|[최성호](https://github.com/c99-dev)|
